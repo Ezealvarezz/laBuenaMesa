@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parrillada</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="img/logoParrillada.jpg" alt="logo parrillada"></a>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#contacto">Ir a contacto</a></li>
+                <li><a href="ubicacion.html">Donde encontrarnos</a></li>
+                <li><a href="#carta">Carta</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main tabindex="0">
+        <section>
+            <h1>Parrillada hot & grill</h1>
+            <p>Somos la mejor parrillada de mendoza con multiples platos y bebidas</p>
+            <img src="img/parrillada_220478_168.jpg" alt="parrillada" width="200px">
+            <img src="img/parrillon.jpg" alt="parrillada completa" width="200px">
+            <img src="img/verduras.jpg" alt="verduras asadas" width="200px">
+        </section>
+        <section id="contacto">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Local</th>
+                        <th>Numero</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Chacras de coria</td>
+                        <td>2613056104</td>
+                        <td>hot&grillchacras@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Aristides</td>
+                        <td>2614164585</td>
+                        <td>hot&grillaristides</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="carta">
+            <div>
+                <h2>Parillada para compartir</h2>
+                <p>Parrillada completa para dos personas. vacio, entraña, chorizo, morcilla, chinchulin</p>
+            </div>
+            <div>
+                <h2>Parrillada de achuras</h2>
+                <p>Achuras para compartir. chinchulin, molleja, chorizo, morcilla, riñon</p>
+            </div>
+            <div>
+                <h2>Parrillada veguie</h2>
+                <p>Verduras a la parrila. zapallo, tomate, papa, camote</p>
+            </div>
+            <div>
+                <h2>Bebidas</h2>
+                <ul>
+                    <li>gaseosa 500ml</li>
+                    <li>gaseosa 1,5l</li>
+                    <li>vino 750ml</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <form id="formulario">
+            <fieldset>
+                <legend>Agendar reserva</legend>
+                <label for="nombre">Nombre completo:</label><br>
+                <input type="text" id="nombre" name="nombre_completo" placeholder="ej: Ezequiel Alvarez" required><br>
+                <label for="sucursal">Elija sucursal:</label>
+                <select name="sucursal" id="sucursal">
+                    <option value="Chacras de coria" selected>Chacras de coria</option>
+                    <option value="Aristides">Aristides</option>
+                </select><br>
+                <label for="fecha">Selecciona una fecha:</label>
+                <input type="date" id="fecha" name="fecha" required><br>
+                <input type="submit" value="Enviar">
+            </fieldset>
+        </form>
+    </footer>
+</body>
+</html>

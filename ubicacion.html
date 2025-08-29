@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="img/logoParrillada.jpg" alt="logo parrillada"></a>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#contacto">Ir a contacto</a></li>
+                <li><a href="ubicacion.html">Donde encontrarnos</a></li>
+                <li><a href="index.html#carta">Carta</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Mapa de nuestra ubicacion</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7368.446477938415!2d-68.87948600289069!3d-32.994163717078344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sar!4v1756467723091!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+    <footer>
+        <form id="formulario">
+            <fieldset>
+                <legend>Agendar reserva</legend>
+                <label for="nombre">Nombre completo:</label><br>
+                <input type="text" id="nombre" name="nombre_completo" placeholder="ej: Ezequiel Alvarez" required><br>
+                <label for="sucursal">Elija sucursal:</label>
+                <select name="sucursal" id="sucursal">
+                    <option value="Chacras de coria" selected>Chacras de coria</option>
+                    <option value="Aristides">Aristides</option>
+                </select><br>
+                <label for="fecha">Selecciona una fecha:</label>
+                <input type="date" id="fecha" name="fecha" required><br>
+                <input type="submit" value="Enviar">
+            </fieldset>
+        </form>
+    </footer>
+</body>
+</html>
